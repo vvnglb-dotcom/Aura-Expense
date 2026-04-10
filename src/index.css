@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  --color-charcoal: var(--theme-charcoal);
+  --color-gray-green: var(--theme-gray-green);
+  --color-vibrant-red: var(--theme-vibrant-red);
+  --color-off-white: var(--theme-off-white);
+  --color-white: var(--theme-white);
+
+  --radius-main: 40px;
+  --radius-nested: 24px;
+  --radius-metric: 16px;
+}
+
+:root {
+  --theme-charcoal: #171e19;
+  --theme-gray-green: #b7c6c2;
+  --theme-vibrant-red: #ca0013;
+  --theme-off-white: #eeebe3;
+  --theme-white: #ffffff;
+}
+
+.dark {
+  --theme-charcoal: #eeebe3;
+  --theme-gray-green: #7a8c87;
+  --theme-vibrant-red: #ff4d5e;
+  --theme-off-white: #0d120f;
+  --theme-white: #171e19;
+}
+
+body {
+  background-color: var(--theme-off-white);
+  color: var(--theme-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

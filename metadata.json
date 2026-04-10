@@ -1,0 +1,5 @@
+{
+  "name": "Aura Expense",
+  "description": "An AI-powered expense manager that helps you track spending, understand patterns, and stay on budget.",
+  "requestFramePermissions": []
+}
